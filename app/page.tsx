@@ -292,7 +292,7 @@ export default function Home() {
           <p className="kicker">12 · 08 · một ngày rất đặc biệt</p>
           <h1>
             Một khu vườn nhỏ
-            <span>dành riêng cho em.</span>
+            <span>dành riêng cho em - THU HÀO.</span>
           </h1>
           <p className="intro-copy">Không gói bằng giấy, không thắt bằng nơ — chỉ có hoa và vài điều chân thành anh đã để dành cho ngày đặc biệt của em.</p>
           <button className="gift-button" onClick={openGift} type="button">
