@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Manrope } from "next/font/google";
+import { Be_Vietnam_Pro, Itim } from "next/font/google";
 import { headers } from "next/headers";
 import "./globals.css";
 
-const display = Cormorant_Garamond({ variable: "--font-display", subsets: ["latin", "vietnamese"], weight: ["400", "500", "600"] });
-const sans = Manrope({ variable: "--font-sans", subsets: ["latin", "vietnamese"] });
+const display = Itim({ variable: "--font-display", subsets: ["latin", "vietnamese"], weight: "400" });
+const sans = Be_Vietnam_Pro({ variable: "--font-sans", subsets: ["latin", "vietnamese"], weight: ["400", "500", "600", "700"] });
 
 export async function generateMetadata(): Promise<Metadata> {
   const incoming = await headers();
@@ -13,13 +13,13 @@ export async function generateMetadata(): Promise<Metadata> {
   const base = new URL(`${protocol}://${host}`);
   return {
     metadataBase: base,
-    title: "Gửi Cục Dàng — Chúc mừng sinh nhật",
-    description: "Một món quà sinh nhật bé xíu, gói bằng những lời thật lòng.",
+    title: "Gửi em Thu Hào — Chúc mừng sinh nhật",
+    description: "Một khu vườn sinh nhật của cẩm tú cầu, hoa hồng và những lời thật lòng dành riêng cho em.",
     icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
     openGraph: {
-      title: "Gửi Cục Dàng — Một ngày thật đẹp",
-      description: "Có một món quà không gói bằng giấy.",
-      images: [{ url: new URL("/og.png", base).toString(), width: 1200, height: 630, alt: "Gửi Cục Dàng — Một ngày thật đẹp" }],
+      title: "Một khu vườn nhỏ dành riêng cho em",
+      description: "Một khu vườn nhỏ dành riêng cho em — nơi những lời chúc dịu dàng đang nở hoa.",
+      images: [{ url: new URL("/og.png", base).toString(), width: 1200, height: 630, alt: "Một khu vườn hoa sinh nhật dành riêng cho em" }],
       type: "website",
       locale: "vi_VN",
     },
